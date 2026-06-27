@@ -16,6 +16,9 @@ cd PoCGen
 > You need Node.js and npm installed.
 
 ```sh
+cd lib/function_location
+npm install
+cd ../..
 npm install
 ```
 
